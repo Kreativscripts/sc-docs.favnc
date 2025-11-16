@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FAVnC</title>
+  <meta name="description" content="Comprehensive legal documentation for Pat Williams (FAVnC) — Privacy, Terms, Rules, License, Refunds, DMCA, Security, Contacts." />
+  <link rel="icon" type="image/png" href="https://cdn3.emoji.gg/emojis/45878-case-file-circle.png" />
+  <style>
+    :root{
+      --bg:#050507;--glass:rgba(255,255,255,0.03);--panel:rgba(255,255,255,0.025);
+      --accent1:#6af;--accent2:#4ee;--muted:rgba(255,255,255,0.46);
+      --card-radius:14px;--blur:12px;--line:rgba(255,255,255,0.04);
+      --mono:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+    }
+    html,body{height:100%;margin:0;font-family:var(--mono);color:#e7eefc;background:
+      radial-gradient(1200px 600px at 10% 10%,rgba(80,60,120,0.06),transparent 6%),
+      radial-gradient(800px 400px at 90% 90%,rgba(20,35,60,0.06),transparent 6%),
+      linear-gradient(180deg,#040405 0%,#07070a 100%);
+      -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+      overflow:auto;padding:28px;box-sizing:border-box;
+    }
+    .wrap{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:320px 1fr;gap:26px;align-items:start;}
+    .sidebar{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));
+      border:1px solid var(--line);border-radius:var(--card-radius);padding:20px;
+      backdrop-filter:blur(var(--blur));box-shadow:0 10px 40px rgba(0,0,0,0.6);
+      height:calc(100vh - 56px);box-sizing:border-box;overflow:auto;
+    }
+    .logo-row{display:flex;align-items:center;gap:12px}
+    .logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--accent1),var(--accent2));
+      display:flex;align-items:center;justify-content:center;font-weight:800;color:#021;
+      box-shadow:0 6px 20px rgba(74,170,255,0.08)
+    }
+    .subtitle{font-size:12px;color:var(--muted);margin-top:6px}
+    .nav{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+    .nav a.fake{display:block;padding:10px 12px;border-radius:10px;color:inherit;text-decoration:none;font-weight:700;background:transparent;border:1px solid transparent;}
+    .nav a.fake.active{background:linear-gradient(90deg,rgba(106,150,255,0.06),rgba(72,210,255,0.03));border-color:rgba(255,255,255,0.03)}
+    .search{margin-top:12px}
+    .search input{width:100%;padding:10px;border-radius:10px;background:transparent;border:1px solid var(--line);color:inherit;font-size:13px;outline:none;backdrop-filter:blur(6px)}
+    .contacts{margin-top:16px;border-top:1px dashed var(--line);padding-top:12px;font-size:13px;color:var(--muted)}
+    .contacts .item{margin-bottom:8px;word-break:break-all}
+    .main{background:transparent;height:calc(100vh - 56px);overflow:auto;padding:6px;border-radius:12px;}
+    .panel{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));
+      border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px;
+      backdrop-filter:blur(var(--blur));box-shadow:0 18px 60px rgba(0,0,0,0.6);
+    }
+    .embed{border-left:6px solid rgba(90,170,255,0.14);padding:14px;border-radius:10px;
+      background:linear-gradient(180deg,rgba(255,255,255,0.015),transparent);
+      display:flex;gap:10px;margin-bottom:12px;align-items:flex-start;justify-content:space-between;
+    }
+    .embed .left{display:flex;flex-direction:column;gap:10px}
+    .embed .author{display:flex;align-items:center;gap:10px}
+    .embed .author img{width:36px;height:36px;border-radius:50%}
+    .embed .thumb{width:56px;height:56px;border-radius:10px;object-fit:cover;opacity:0.9}
+    .muted{color:var(--muted);font-size:13px}
+    h2{margin:0 0 10px;font-size:20px}
+    h3.section{margin:10px 0 6px;font-size:16px}
+    p,li{font-size:14px;line-height:1.55;color:#dfeeff}
+    ul{padding-left:20px}
+    .code{background:rgba(0,0,0,0.45);padding:12px;border-radius:10px;font-family:monospace;font-size:13px;overflow:auto;color:#d8f0ff}
+    .linkish{display:block;padding:8px;border-radius:8px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.02);font-family:monospace;font-size:13px;color:#d8f0ff;cursor:pointer;}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}footer{margin-top:8px;color:var(--muted);font-size:13px}
+    @media(max-width:980px){.wrap{grid-template-columns:1fr;gap:18px}.sidebar{height:auto}.main{height:auto}.embed{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <aside class="sidebar">
+      <div class="logo-row">
+        <img src="https://cdn3.emoji.gg/emojis/45878-case-file-circle.png" alt="FAVnC" style="width:52px;height:52px;border-radius:12px"/>
+        <div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <div style="font-weight:800;font-size:18px">FAVnC</div>
+            <div style="font-size:12px;color:var(--muted);padding:4px 8px;border-radius:8px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.01)">Pat Williams</div>
+          </div>
+          <div class="subtitle">Legal hub • Privacy • Terms • Rules • FAVnC License</div>
+        </div>
+      </div>
+      <div class="search"><input id="sidebarSearch" placeholder="Filter sections, keywords (refund, license, vouch, dmca)"/></div>
+      <nav class="nav" id="navList">
+        <a href="/privacy" class="fake active" data-route="/privacy">Privacy Policy</a>
+        <a href="/terms" class="fake" data-route="/terms">Terms of Service</a>
+        <a href="/rules" class="fake" data-route="/rules">Rules & Conduct</a>
+        <a href="/license" class="fake" data-route="/license">FAVnC License</a>
+        <a href="/refund" class="fake" data-route="/refund">Refund & Payment Policy</a>
+        <a href="/dmca" class="fake" data-route="/dmca">DMCA, Copyright & Takedowns</a>
+        <a href="/security" class="fake" data-route="/security">Security & Logs</a>
+        <a href="/contact" class="fake" data-route="/contact">Contact & Accounts</a>
+      </nav>
+      <div class="contacts">
+        Main - https://discord.com/users/918945040666091520<br>
+        Nexus - https://discord.com/users/1307790047075893321<br>
+        Backup - https://discord.com/users/1372363569559113778<br>
+        Roblox - https://www.roblox.com/users/3963189371/profile<br>
+        GitHub - https://github.com/Kreativscripts<br>
+        Org - https://github.com/gg-favnc
+      </div>
+    </aside>
+
+    <main class="main" id="main">
+      <div class="panel" id="previewTop">
+        <div class="embed">
+          <div class="left">
+            <div class="author">
+              <img src="https://cdn3.emoji.gg/emojis/45878-case-file-circle.png" alt="icon"/>
+              <div>
+                <div style="display:flex;align-items:center;gap:8px">
+                  <div style="font-weight:800">FAVnC Legal Hub</div>
+                  <div class="muted" style="font-size:13px">by Pat Williams</div>
+                </div>
+                <div class="muted" style="font-size:13px">Comprehensive legal information • Last updated: Oct 17, 2025</div>
+              </div>
+            </div>
+            <div>
+              <h3 style="margin-top:6px">What this page contains</h3>
+              <div class="muted">Privacy, Terms, Rules, License, Refunds, DMCA, Security, and Contact — all unified in one clean legal page for clarity and trust.</div>
+            </div>
+          </div>
+          <img class="thumb" src="https://cdn3.emoji.gg/emojis/45878-case-file-circle.png" alt="thumb"/>
+        </div>
+      </div>
+
+
+
+      <section class="panel" data-section="privacy" id="privacy">
+        <h2>Privacy Policy</h2>
+        <p>This Privacy Policy explains what data Pat Williams (operating as FAVnC) collects, why it is collected, how it is used, how long it is retained, and how you can exercise your rights. Last updated October 17, 2025.</p>
+
+        <h3 class="section">Definitions</h3>
+        <ul>
+          <li><strong>Controller:</strong> Pat Williams (FAVnC), the individual/entity that determines the purposes and means of processing personal data.</li>
+          <li><strong>Personal Data:</strong> Any information relating to an identifiable person, including Discord IDs, Roblox IDs, usernames, payment transaction data, contact messages, and IP addresses.</li>
+        </ul>
+
+        <h3 class="section">Categories of Data Collected</h3>
+        <ul>
+          <li><strong>Account information:</strong> Display name, Discord user ID, Roblox user ID, GitHub username when provided.</li>
+          <li><strong>Contact data:</strong> Messages, support requests, order references, email addresses when provided in receipts or direct messages.</li>
+          <li><strong>Transaction data:</strong> Payment receipts, payment provider transaction IDs, amounts, currency, timestamps, and delivery confirmations.</li>
+          <li><strong>Technical data:</strong> IP address, approximate geo-location (city-level), user agent string, device type, OS and browser version, basic telemetry for fraud prevention and service quality.</li>
+          <li><strong>Service usage:</strong> Logs of items purchased, license keys issued, timestamps of delivery, dispute records, and any screenshots or proofs voluntarily provided by users.</li>
+        </ul>
+
+        <h3 class="section">Purposes of Processing</h3>
+        <ul>
+          <li>To verify identity and deliver purchased services and digital assets.</li>
+          <li>To process payments, issue receipts, and handle refunds or exchanges where applicable.</li>
+          <li>To detect and prevent fraud, abuse, unauthorized transactions, and to protect rights and property.</li>
+          <li>To comply with legal obligations, respond to lawful requests from authorities, and to defend against claims.</li>
+          <li>To improve products and services, analyze usage patterns, and communicate important updates about services or policies.</li>
+        </ul>
+
+        <h3 class="section">Lawful Basis</h3>
+        <ul>
+          <li>Contract performance: to fulfill orders and provide services requested by users.</li>
+          <li>Legal compliance: to comply with applicable laws or lawful requests by authorities.</li>
+          <li>Legitimate interests: fraud prevention, network security, dispute investigation, and service improvement.</li>
+        </ul>
+
+        <h3 class="section">Data Sharing & Processors</h3>
+        <ul>
+          <li>Payment processors (for example payment gateway services) to process transactions.</li>
+          <li>Technical service providers and hosting providers used to operate infrastructure. These providers are required to protect data and only process data on behalf of FAVnC.</li>
+          <li>Legal authorities when required by law or to respond to court orders, subpoenas, or investigations.</li>
+          <li>In case of corporate sale or transfer, necessary data may be transferred to the buyer under confidentiality obligations.</li>
+        </ul>
+
+        <h3 class="section">Retention Periods</h3>
+        <ul>
+          <li>Transactional and payment records: retained for a minimum of 1 year for audit and dispute resolution unless law requires a different period.</li>
+          <li>Support and communication logs: retained for 1 year or longer if required by dispute or legal processes.</li>
+          <li>Technical logs (IP, user agent): retained for no longer than 90 days for typical logs, except where retained longer for fraud investigations.</li>
+        </ul>
+
+        <h3 class="section">Security Measures</h3>
+        <p>Administrative, technical and organizational measures are implemented proportionate to risk. Access to data is limited to authorized personnel. Backups are encrypted where feasible. No system is 100% secure; breaches will be handled per legal obligations and affected users will be notified when required by law.</p>
+
+        <h3 class="section">Your Rights</h3>
+        <ul>
+          <li>Access: request a copy of personal data held about you.</li>
+          <li>Rectification: request correction of inaccurate personal data.</li>
+          <li>Erasure: request deletion when lawful (subject to retention obligations and legitimate interests).</li>
+          <li>Restriction: request processing limit where accuracy is contested or for other legal reasons.</li>
+          <li>Object: object to processing based on legitimate interests where applicable.</li>
+        </ul>
+        <p>Requests should include proof of identity and be sent via the Contact section. Responses will follow applicable law and may require reasonable verification.</p>
+
+        <h3 class="section">Children</h3>
+        <p>Services are not directed at children under 13 (or local age of consent). If a parent believes their child's personal data was provided to FAVnC, contact the owner to request deletion.</p>
+      </section>
+
+      <section class="panel" data-section="terms" id="terms" style="display:none">
+        <h2>Terms of Service</h2>
+        <p>These Terms of Service ("Terms") form a legally binding agreement between you ("User", "Buyer") and Pat Williams (doing business as FAVnC). By accessing, purchasing, or using services and products from FAVnC you agree to these Terms. If you do not agree, do not use FAVnC services.</p>
+
+        <h3 class="section">Acceptance & Scope</h3>
+        <p>These Terms apply to all interactions, purchases, communications, downloads, and deliveries involving FAVnC. Additional terms may apply per-product and will be specified in order confirmations or license files.</p>
+
+        <h3 class="section">Purchases, Payment & Delivery</h3>
+        <ul>
+          <li>All purchases require payment in full before delivery. Payment must be cleared before service or digital goods are released.</li>
+          <li>Accepted payment methods will be specified per-offer. Users are responsible for any fees from their banks or payment providers.</li>
+          <li>Delivery timelines are estimates; delays may occur due to payment clearance or other operational reasons. Delivery confirmation (screenshots, messages, or timestamps) will be retained by FAVnC.</li>
+          <li>Failure to provide accurate payment details may delay or prevent delivery; FAVnC is not liable for user errors in payment instructions.</li>
+        </ul>
+
+        <h3 class="section">User Responsibilities</h3>
+        <ul>
+          <li>Provide accurate contact and payment details when purchasing.</li>
+          <li>Do not claim or present FAVnC payment receipts, vouches, or materials as your own.</li>
+          <li>Use delivered materials only within the scope of the license purchased.</li>
+        </ul>
+
+        <h3 class="section">Prohibited Conduct</h3>
+        <ul>
+          <li>Impersonation of FAVnC or using FAVnC vouches to represent yourself as FAVnC.</li>
+          <li>Distributing, reselling, or republishing restricted assets without written permission.</li>
+          <li>Attempting to access FAVnC internal systems, bypass protections, or perform unauthorized actions.</li>
+        </ul>
+
+        <h3 class="section">Enforcement, Remedies & Legal Action</h3>
+        <p>Violations may result in immediate termination of service, account blacklisting, refund denial, and civil or criminal action. FAVnC reserves the right to pursue injunctive relief, damages, and legal fees where applicable.</p>
+
+        <h3 class="section">Warranties & Disclaimers</h3>
+        <p>Services and goods are provided "as-is". FAVnC disclaims all warranties to the fullest extent permitted by law. Where law prohibits such disclaimers, FAVnC's liability is limited to the purchase price of the affected product.</p>
+
+        <h3 class="section">Limitation of Liability</h3>
+        <p>FAVnC is not liable for indirect, special, incidental, consequential, or punitive damages. FAVnC's aggregate liability for direct damages is limited to the total payments made by the user to FAVnC in the 12 months preceding the claim.</p>
+
+        <h3 class="section">Indemnification</h3>
+        <p>Users agree to indemnify and hold FAVnC harmless from claims, losses, damages, liabilities and expenses (including reasonable attorney fees) arising from user breach of these Terms, misuse of services, or violation of third-party rights.</p>
+
+        <h3 class="section">Governing Law & Jurisdiction</h3>
+        <p>These Terms are governed by the laws of Trinidad and Tobago. Any dispute shall be subject to the exclusive jurisdiction of the courts of Trinidad and Tobago unless otherwise mutually agreed in writing.</p>
+
+        <h3 class="section">Changes to Terms</h3>
+        <p>FAVnC may modify these Terms by publishing an updated version. Continued use of services after the update constitutes acceptance. Users will be notified of material changes through documented channels where possible.</p>
+      </section>
+
+      <section class="panel" data-section="rules" id="rules" style="display:none">
+        <h2>Rules & Code of Conduct</h2>
+        <p>These rules apply to interactions with FAVnC services, transactions, communities, and any materials provided by FAVnC.</p>
+
+        <h3 class="section">Core Rules</h3>
+        <ul>
+          <li>Treat others respectfully. Harassment, bullying, threats, or discriminatory language is not tolerated.</li>
+          <li>Do not attempt to steal, scam, or fake payments or proofs of payment.</li>
+          <li>Do not reuse FAVnC vouches, payment proofs, or testimonials for your own benefit or marketing.</li>
+          <li>Do not publish private keys, personal payment information, or sensitive materials in public forums.</li>
+        </ul>
+
+        <h3 class="section">Vouches, Proofs & Reputation</h3>
+        <p>Vouches, testimonials, and payment proofs created by or for FAVnC remain FAVnC property. Reusing or misrepresenting these materials for personal gain or impersonation is strictly prohibited and will result in enforcement actions including legal pursuit.</p>
+
+        <h3 class="section">Sanctions & Consequences</h3>
+        <ul>
+          <li>First offenses may result in warnings or account suspension.</li>
+          <li>Repeated or serious offenses may result in permanent bans, refusal of service, and pursuit of civil remedies.</li>
+          <li>Fraudulent chargebacks, false disputes, or false takedown claims will be contested and may lead to prosecution where applicable.</li>
+        </ul>
+      </section>
+
+      <section class="panel" data-section="license" id="license" style="display:none">
+        <h2>FAVnC License</h2>
+        <p>The "FAVnC License" governs use of digital assets, code, resources, or other deliverables provided by Pat Williams under FAVnC. The license below is a general license; specific products may include additional license documents that supersede where specified.</p>
+
+        <h3 class="section">Grant of License</h3>
+        <p>FAVnC grants a limited, non-exclusive, non-transferable license to use the delivered item only for the purposes explicitly permitted in the purchase or license file. No rights are transferred beyond those expressly granted.</p>
+
+        <h3 class="section">License Tiers & Examples</h3>
+        <ul>
+          <li><strong>Personal Use:</strong> Use the asset for the owner's personal projects. Redistribution and resale prohibited.</li>
+          <li><strong>Commercial Use (Standard):</strong> Use in commercial projects for the licensee only, not for resale. Redistribution or sublicensing prohibited.</li>
+          <li><strong>Extended / Redistribution Rights:</strong> Only granted if explicitly purchased and documented in a written license file. The scope of redistribution will be clearly described.</li>
+        </ul>
+
+        <h3 class="section">Restrictions</h3>
+        <ul>
+          <li>No redistribution, resale, sublicensing, or public sharing unless explicitly permitted.</li>
+          <li>No removal or alteration of license, copyright, or attribution notices embedded in the files.</li>
+          <li>No reverse engineering to produce a competing product for sale without explicit permission.</li>
+        </ul>
+
+        <h3 class="section">Termination</h3>
+        <p>Violation of license terms results in immediate termination of rights. FAVnC may pursue injunctive relief and damages. Upon termination, the licensee must stop using the materials and delete all copies unless otherwise required by law for record-keeping.</p>
+
+        <h3 class="section">Sample License Statement</h3>
+        <div class="code">FAVnC License (sample)
+Copyright (c) 2025 Pat Williams (FAVnC)
+Permission is granted to the licensee only as set forth in the purchase agreement. Redistribution or resale is strictly prohibited unless expressly authorized in writing by Pat Williams. All rights reserved.</div>
+      </section>
+
+      <section class="panel" data-section="refund" id="refund" style="display:none">
+        <h2>Refund & Payment Policy</h2>
+        <p>Clear rules around payment, refunds, disputes, and chargebacks to protect both buyers and FAVnC. Payments must be made before delivery. Refunds are exceptional and considered case-by-case.</p>
+
+        <h3 class="section">Payment Rules</h3>
+        <ul>
+          <li>Users MUST pay first before receiving items or services.</li>
+          <li>Payment confirmation is required before any delivery is performed.</li>
+          <li>Users are responsible for sending the correct payment details; incorrect payments may be unrecoverable.</li>
+        </ul>
+
+        <h3 class="section">Refund Criteria</h3>
+        <ul>
+          <li>Refunds may be considered if FAVnC fails to deliver the product within agreed timeframe and fails to resolve the issue after reasonable notice.</li>
+          <li>Refunds are NOT issued for buyer's change of mind after delivery unless otherwise specified in product terms.</li>
+          <li>Evidence such as payment receipt, order ID, and screenshots of the issue must be provided for a refund request to be considered.</li>
+        </ul>
+
+        <h3 class="section">Chargebacks & Disputes</h3>
+        <p>Fraudulent chargebacks will be contested. If a chargeback is made without prior dispute resolution, FAVnC will provide evidence to the payment processor. Users who initiate fraudulent chargebacks may be subject to legal action and civil recovery of damages and fees.</p>
+      </section>
+
+      <section class="panel" data-section="dmca" id="dmca" style="display:none">
+        <h2>DMCA, Copyright & Takedowns</h2>
+        <p>FAVnC enforces copyright protections. If you believe content owned by you was used without permission, send a takedown request with required details. False claims may be actionable.</p>
+
+        <h3 class="section">How to Submit a Takedown Request</h3>
+        <div class="code">Required information for a takedown notice:
+1) Your full legal name and contact information.
+2) Description of the copyrighted work you claim was infringed.
+3) Exact location (URL or path) of the infringing material.
+4) A statement that you have a good faith belief the use is unauthorized.
+5) A statement, under penalty of perjury, that the information in the notice is accurate and you are the copyright owner or authorized agent.
+6) Your signature (electronic or physical).</div>
+
+        <h3 class="section">Counter-Notification</h3>
+        <p>If you receive a takedown and believe it was mistaken, provide a counter-notice that includes contact details, identification of the removed content, a statement consenting to jurisdiction, and a declaration under penalty of perjury.</p>
+      </section>
+
+      <section class="panel" data-section="security" id="security" style="display:none">
+        <h2>Security, Data Retention & Logs</h2>
+        <p>Overview of security practices, logging, breach handling and retention schedules.</p>
+
+        <h3 class="section">Security Practices</h3>
+        <ul>
+          <li>Access to production systems is limited and audited.</li>
+          <li>Backups are performed regularly and protected; encryption is used where feasible.</li>
+          <li>Passwords and secrets are stored using secure vaults and not in plain text.</li>
+        </ul>
+
+        <h3 class="section">Breach Notification</h3>
+        <p>In the event of a security breach that affects personal data, FAVnC will comply with legal notification requirements, notify affected users when required, and take steps to contain and remediate the breach.</p>
+
+        <h3 class="section">Retention Summary</h3>
+        <div class="two">
+          <div>
+            <h4>Data Type</h4>
+            <ul>
+              <li>Payment records — 1 year (minimum)</li>
+              <li>Support logs — 1 year (or longer if dispute ongoing)</li>
+              <li>IP logs — 90 days (unless fraud investigation)</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Notes</h4>
+            <ul>
+              <li>Legal holds may require longer retention.</li>
+              <li>Users can request deletion subject to retention obligations.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" data-section="dispute" id="dispute" style="display:none">
+        <h2>Dispute Resolution, Governing Law & Jurisdiction</h2>
+        <p>These policies describe how disputes are handled and which law applies.</p>
+
+        <h3 class="section">Informal Resolution</h3>
+        <p>Before filing formal legal action, users should first contact FAVnC to resolve issues. Provide proof of payment, order ID, and a description of the issue.</p>
+
+        <h3 class="section">Formal Disputes</h3>
+        <p>Disputes unresolved informally will be governed by the laws of Trinidad and Tobago and subject to the courts of Trinidad and Tobago. Parties may agree in writing to alternative dispute mechanisms such as arbitration.</p>
+
+        <h3 class="section">Limitation Period</h3>
+        <p>Claims must be brought within any statutory period required by applicable law. Failure to bring a claim within such period may bar recovery.</p>
+      </section>
+
+      <section class="panel" data-section="contact" id="contact" style="display:none">
+        <h2>Contact & Accounts</h2>
+        <p>Primary contact details for business, support, and legal notices. Provided as plain text links for clarity and portability.</p>
+
+        <div class="section" style="margin-top:12px">
+          <div class="muted">Owner / Operator</div>
+          <div style="font-weight:700;margin-top:6px">Pat Williams (FAVnC)</div>
+        </div>
+
+        <div style="margin-top:12px">
+          <div class="muted">Discord Accounts</div>
+          <div class="linkish">Main - https://discord.com/users/918945040666091520</div>
+          <div class="linkish">Nexus Command - https://discord.com/users/1307790047075893321</div>
+          <div class="linkish">Backup - https://discord.com/users/1372363569559113778</div>
+        </div>
+
+        <div style="margin-top:12px">
+          <div class="muted">Roblox</div>
+          <div class="linkish">https://www.roblox.com/users/3963189371/profile</div>
+        </div>
+
+        <div style="margin-top:12px">
+          <div class="muted">GitHub</div>
+          <div class="linkish">Personal - https://github.com/Kreativscripts</div>
+          <div class="linkish">Nexus Command - https://github.com/gg-favnc</div>
+        </div>
+
+        <div style="margin-top:12px">
+          <div class="muted">Legal / Business Inquiries</div>
+          <p>For legal notices and business inquiries include order numbers, payment receipts, and a clear description of the issue. Use the Discord accounts above for initial contact. Formal legal notices should be addressed to Pat Williams (FAVnC) via verified channels provided on receipts or agreements.</p>
+        </div>
+      </section>
+
+      <section class="panel" data-section="examples" id="examples" style="display:none">
+        <h2>Examples, Templates & Samples</h2>
+        <p>Practical templates to speed up requests and notices. Copy, fill in, and send via your message channel to the relevant contact above.</p>
+
+        <h3 class="section">Payment / Support Request Template</h3>
+        <div class="code">Subject: Support Request — Order #ORDER_ID
+User: Your Discord Name (Your Discord ID)
+Order ID: ORDER_ID
+Payment date: YYYY-MM-DD
+Payment provider: (e.g., PayPal, Bank Transfer)
+Amount: AMOUNT
+Description: Describe the issue, attach screenshots or receipts.
+Requested resolution: (refund, delivery, replacement)
+</div>
+
+        <h3 class="section">DMCA Takedown Template</h3>
+        <div class="code">To: Pat Williams (FAVnC)
+I am the owner of copyrighted work described as: [DESCRIPTION]
+Location of infringing material: [URL]
+I have a good faith belief use is unauthorized. My contact: [Name, Address, Email]
+I declare under penalty of perjury that the information is accurate and I am the owner or authorized agent.
+Signature: [Your name]
+Date: YYYY-MM-DD
+</div>
+
+        <h3 class="section">Data Access Request Template</h3>
+        <div class="code">Subject: Data Access Request
+Full name:
+Discord ID:
+Email (if provided):
+Description of data requested:
+Order IDs (if applicable):
+Preferred delivery method for data (e.g., paste, file):
+Signature and date:
+</div>
+      </section>
+
+      <footer>© <span id="year"></span> Pat Williams — FAVnC. This document consolidates legal and operational policies. This is not legal advice. For binding legal guidance consult a qualified attorney.</footer>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const routes = {'/privacy':'privacy','/terms':'terms','/rules':'rules','/license':'license','/refund':'refund','/dmca':'dmca','/security':'security','/dispute':'dispute','/contact':'contact','/examples':'examples'};
+    const nav = document.getElementById('navList');
+    const navItems = Array.from(nav.querySelectorAll('.fake'));
+    function showSection(name){
+      document.querySelectorAll('[data-section]').forEach(s=>{
+        s.style.display = (s.id === name) ? '' : 'none';
+      });
+    }
+    function setActive(path){
+      navItems.forEach(n => n.classList.toggle('active', n.getAttribute('data-route') === path));
+    }
+    function navigate(path, push = true){
+      const key = path in routes ? routes[path] : 'privacy';
+      showSection(key);
+      setActive(path);
+      if(push) history.pushState({path}, '', path);
+    }
+    nav.addEventListener('click', e=>{
+      const a = e.target.closest('.fake');
+      if(!a) return;
+      e.preventDefault();
+      navigate(a.getAttribute('data-route'));
+    });
+    window.addEventListener('popstate', e=>{
+      const p = (e.state && e.state.path) || location.pathname;
+      navigate(p, false);
+    });
+    const initial = (location.pathname in routes) ? location.pathname : '/privacy';
+    navigate(initial, false);
+
+    const sidebarSearch = document.getElementById('sidebarSearch');
+    sidebarSearch.addEventListener('input', ()=>{
+      const q = sidebarSearch.value.trim().toLowerCase();
+      document.querySelectorAll('.panel').forEach(panel=>{
+        panel.style.display = panel.innerText.toLowerCase().includes(q) ? '' : 'none';
+      });
+      if(q === '') {
+        const current = (location.pathname in routes) ? routes[location.pathname] : 'privacy';
+        showSection(current);
+      }
+    });
+    window.addEventListener('keydown', e=>{
+      if(e.key === '/' && document.activeElement !== sidebarSearch){ e.preventDefault(); sidebarSearch.focus(); sidebarSearch.select(); }
+    });
+    const links = document.querySelectorAll('.linkish');
+    links.forEach(l => { l.addEventListener('click', ()=>{}); });
+  </script>
+</body>
+</html>
